@@ -1,4 +1,4 @@
-ReplyNodes is an agent-native API infrastructure layer that gives AI agents read-only access to external platforms and data providers through REST APIs and a remote MCP server.
+ReplyNodes is an agent-native API infrastructure layer that gives AI agents access to external platforms and data providers through REST APIs and a remote MCP server.
 
 # ReplyNodes
 
